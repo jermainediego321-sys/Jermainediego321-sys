@@ -1,6 +1,6 @@
 ## 💫 About Me
 
-I'm an aspiring **Cloud Engineer** with a passion for **Microsoft Azure, Artificial Intelligence, and Networking**. I enjoy building cloud solutions, automating processes, and continuously expanding my knowledge of modern technologies. My goal is to create innovative, scalable solutions while contributing to the tech community through learning, collaboration, and open-source projects.
+I am a **Cloud Engineer** with a passion for **Microsoft Azure, Artificial Intelligence, and Networking**. I enjoy building cloud solutions, automating processes, and continuously expanding my knowledge of modern technologies. My goal is to create innovative, scalable solutions while contributing to the tech community through learning, collaboration, and open-source projects.
 
 ### 🛠️ Core Technologies
 
