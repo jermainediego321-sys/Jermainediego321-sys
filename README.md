@@ -4,18 +4,30 @@ I am a **Cloud Engineer** with a passion for **Microsoft Azure, Artificial Intel
 
 View my portfolio 👉🏻 https://jermainediego321-sys.github.io/Portfolio/
 
+
 ### 🛠️ Core Technologies
 
-☁️ Microsoft Azure  
-🤖 Artificial Intelligence & LLMs  - Claude Code, Codex, AI Foundry, Gemini
+**Cloud & Infrastructure**
+- ☁️ Microsoft Azure (VMs, AKS, Virtual Networks, App Services, IAM / Entra ID)
+- 🏗️ Infrastructure as Code — Terraform, Bicep, ARM Templates
+- 🌐 Networking — TCP/IP, DNS, VPNs, Load Balancers, Firewalls, NSGs
+- 🐧 Linux & Windows Server Administration
 
-🌐 Networking  
-💻 Java  
-☕ Kubernetes 
-🐳 Docker  
-🐙 Git & GitHub  
-⚙️ GitHub Actions  
-🗄️ SQL / Postgres
+**AI & Automation**
+- 🤖 Artificial Intelligence & LLMs — Claude Code, Codex, Azure AI Foundry, Gemini
+- ⚡ Workflow Automation — Power Automate, REST APIs, Webhooks, n8n
+
+**Containers, DevOps & Monitoring**
+- 🐳 Docker
+- ☸️ Kubernetes
+- 🐙 Git & GitHub
+- ⚙️ GitHub Actions (CI/CD)
+- 📊 Monitoring & Observability — Azure Monitor, Log Analytics, Prometheus, Grafana
+
+**Programming & Databases**
+- 💻 Java
+- 🐍 Python, Bash & PowerShell
+- 🗄️ SQL / PostgreSQL
 
 
 ## 🌐 Socials:
