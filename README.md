@@ -8,6 +8,7 @@ View my portfolio 👉🏻 https://jermainediego321-sys.github.io/Portfolio/
 
 ☁️ Microsoft Azure  
 🤖 Artificial Intelligence & LLMs  - Claude Code, Codex, AI Foundry, Gemini
+
 🌐 Networking  
 💻 Java  
 ☕ Kubernetes 
