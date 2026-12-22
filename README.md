@@ -2,17 +2,20 @@
 
 I am a **Cloud Engineer** with a passion for **Microsoft Azure, Artificial Intelligence, and Networking**. I enjoy building cloud solutions, automating processes, and continuously expanding my knowledge of modern technologies. My goal is to create innovative, scalable solutions while contributing to the tech community through learning, collaboration, and open-source projects.
 
+View my portfolio 👉🏻 https://jermainediego321-sys.github.io/Portfolio/
+
 ### 🛠️ Core Technologies
 
 ☁️ Microsoft Azure  
-🤖 Artificial Intelligence & LLMs  
+🤖 Artificial Intelligence & LLMs  - Claude Code, Codex, AI Foundry, Gemini
 🌐 Networking  
 💻 Java  
-☕ Spring Boot  
+☕ Kubernetes 
 🐳 Docker  
 🐙 Git & GitHub  
 ⚙️ GitHub Actions  
-🗄️ SQL
+🗄️ SQL / Postgres
+
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Jermaindiego) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-HANDLE-HERE) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/Jermainediego) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@Jermain031) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@jermaindiego?si=xUV7kv0fbPaCVtp_) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jermainediego08@icloud.com)
