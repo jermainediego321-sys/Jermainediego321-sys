@@ -16,7 +16,7 @@ View my portfolio 👉🏻 https://jermainediego321-sys.github.io/Portfolio/
 - 🔐 Identity & Access - Microsoft Entra ID, RBAC, Zero Trust, Conditional Access
 - 🛡️ Cloud & Network Security - Azure Key Vault, Microsoft Defender for Cloud, WAF, DDoS Protection
 - 🔍 Threat & Security Operations - Microsoft Sentinel (SIEM), Network Segmentation, SSL/TLS
-- 🔒 DevSecOps — Secrets Management, Vulnerability Scanning, Security Baselines
+- 🔒 DevSecOps - Secrets Management, Vulnerability Scanning, Security Baselines
 
 **AI & Automation**
 - 🤖 Artificial Intelligence & LLMs - Claude Code, Codex, Azure AI Foundry, Gemini
